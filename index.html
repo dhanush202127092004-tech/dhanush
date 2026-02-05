@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Form Details</legend>
+    <form action="">
+        <label for="name">Name: </label>
+        <input type="text" minlength="8" maxlength="30" required id="name" placeholder="name"> <br>
+        <label for="email">Email: </label>
+        <input type="email" pattern="/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/" multiple placeholder="email" id="email"> <br>
+        <input type="color">
+        <br>
+        <label for="pa">Password: </label>
+        <input type="password" id="pa" placeholder="Password">
+        <br> 
+        <input type="datetime-local" name="" id="">
+        <br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender"> 
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender">
+        <br>
+        <input type="checkbox" id="ch">
+        <label for="ch">i agree terms and conditions</label>
+        <br>
+        <input type="file" accept=".jpg,.jpeg,.png,.svg">
+         <br>
+         <input type="image" src="https://media.istockphoto.com/id/814423752/photo/eye-of-model-with-colorful-art-make-up-close-up.jpg?s=612x612&w=0&k=20&c=l15OdMWjgCKycMMShP8UK94ELVlEGvt7GmB_esHWPYE=" width="300px"> <br>
+         <input type="number" min="18" max="30">
+         <br>
+         <input type="range" max="100" value="90">
+         <br>
+         <input type="submit">
+         <button type="submit">Submit</button> 
+         <input type="reset">
+         <input type="search" placeholder="search"> <br>
+         <input type="url" placeholder="url"> <br>
+         <select name="" id="">
+            <optgroup label="Non-veg">
+                <option value="">Briyani</option>
+                <option value="" selected>Chicken-65</option>
+                <option value="">Gravy</option>
+            </optgroup>
+            <optgroup label="veg">
+                <option value="">White Rice</option>
+                <option value="">Sambar</option>
+                <option value="">Curd Rice</option>
+            </optgroup>
+         </select>
+         <label for="cor">Course: </label>
+         <input type="text" id="cor" placeholder="Course">
+         <datalist>
+            <option value="HTML"></option>
+            <option value="CSS"></option>
+            <option value="JS"></option>
+            <option value="Bootstrap"></option>
+            <option value="React"></option> 
+         </datalist>
+    </form>
+    <textarea name="" id=""></textarea>
+    </fieldset>
+</body>
+</html>
